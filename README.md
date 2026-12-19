@@ -1,6 +1,6 @@
 # DIO Agent — Segurança Defensiva
 
-Agente educacional em português que ensina fundamentos de segurança defensiva, análise de vulnerabilidades e testes de segurança autorizados. O projeto combina uma persona de professor, skills especializadas e exemplos locais para ajudar o estudante a entender riscos, interpretar evidências e validar melhorias com responsabilidade.
+Agente educacional complementar ao DIO-Agent que ensina fundamentos de segurança defensiva, análise de vulnerabilidades e testes de segurança autorizados. O projeto combina uma persona de professor, skills especializadas e exemplos locais para ajudar o estudante a entender riscos, interpretar evidências e validar melhorias com responsabilidade.
 
 > **Descrição sugerida para o campo “About” do GitHub:** Agente educacional em português para aprender segurança defensiva, análise de vulnerabilidades e testes autorizados, com orientação passo a passo e exemplo de testes locais de login.
 
